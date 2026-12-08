@@ -170,7 +170,7 @@ O projeto é desenvolvido pelas seguintes pessoas
 |Nome|Função|Github|
 |-----|-----|------|
 | Cecília Costa Rebelo Cunha |Scrum Master (Líder de projeto)| [CeciliaCunha](https://github.com/CeciliaCunha) |
-|Arthur Luiz Silva Guedes|Product Manager (PO)| [ArthurLuizUnB](https://github.com/ArthurLuizUnB)|
+|Arthur Luiz Silva Guedes|Product Manager (PO)& Back-end Developer | [ArthurLuizUnB](https://github.com/ArthurLuizUnB)|
 |Átila Sobral de Oliveira|Developer| [Atila05](https://github.com/Atila05)|
 |Nathan Pontes Romão|Developer (Líder)| [nathanpromao](https://github.com/nathanpromao)|
 |João Pedro Ferreira Gomes |Designer|[Joao-PFG](https://github.com/Joao-PFG)|
